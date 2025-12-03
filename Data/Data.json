@@ -5,7 +5,7 @@
         "tipo": "Suscripción",
         "tiempo": "1 mes",
         "precio": 15000,
-        "imagen": "https://via.placeholder.com/150"
+        "imagen": "https://m.media-amazon.com/images/I/51rttY7a+9L._h1_.png"
     },
     {
         "id": 2,
@@ -13,6 +13,6 @@
         "tipo": "Suscripción",
         "tiempo": "1 mes",
         "precio": 20000,
-        "imagen": "https://via.placeholder.com/150"
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGZhYUrmk6vDmi1-Pj7oI-HzTpQDCi9-IFTA&s"
     }
 ]
